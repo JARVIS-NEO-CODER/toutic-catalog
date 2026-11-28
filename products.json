@@ -1210,5 +1210,44 @@
   "lien": "https://store.moma.org/products/casio-la670w-1-digital-watch",
   "img": "https://cdn.shopify.com/s/files/1/0623/7962/2630/files/0d30a96c-510d-4e1d-873c-30d60dd59dff.jpg",
   "priceUsd": "40,00 $"
+ },
+ {
+  "id": "mug-auto-melangeur-led",
+  "name": "Mug auto-mélangeur électrique avec écran température",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "51,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le mug viral TikTok : il mélange tout seul ton café, chocolat chaud ou thé, avec affichage de la température. 380-400 ml, sans effort. 268 avis vérifiés, 4,6/5.",
+  "fourn": "SmartPursue",
+  "lien": "https://dgcshop.com/products/self-stirring-mug-lcd-temperature-display",
+  "img": "https://cdn.shopify.com/s/files/1/0754/7417/4270/files/Sdb30a57e5d914bf5bd067dff1b5155e61.webp",
+  "priceUsd": "34,99 $"
+ },
+ {
+  "id": "sac-banane-techwear",
+  "name": "Sac banane techwear sling chest bag noir",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "56,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le sling bag techwear porté sur la poitrine, plusieurs poches, look streetwear cyberpunk. Taille unique. 7 avis vérifiés, 4,9/5.",
+  "fourn": "Techwear Official",
+  "lien": "https://techwearofficial.com/products/techwear-sling-chest-bag",
+  "img": "https://cdn.shopify.com/s/files/1/0634/1335/4713/files/Techwear-Sling-Chest-Bag_2_63e5b13c-9ac3-4c60-a3db-5f3e11075cb9.png",
+  "priceUsd": "38,99 $"
+ },
+ {
+  "id": "pack-capcut-creator",
+  "name": "Pack CapCut Creator : effets et transitions virales",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "22,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Le pack complet pour monter des vidéos virales sur CapCut : effets, transitions, templates prêts à l'emploi. Téléchargement immédiat après achat.",
+  "fourn": "ClashiVFX",
+  "lien": "https://clashivfx.com/products/capcut-creator-pack",
+  "img": "https://cdn.shopify.com/s/files/1/0687/5221/2143/files/Comp1_0-00-00-00_f8090955-0ef2-41f2-96f1-3cb41cf734a2.png",
+  "priceUsd": "24,99 $"
  }
 ]
