@@ -1249,5 +1249,44 @@
   "lien": "https://clashivfx.com/products/capcut-creator-pack",
   "img": "https://cdn.shopify.com/s/files/1/0687/5221/2143/files/Comp1_0-00-00-00_f8090955-0ef2-41f2-96f1-3cb41cf734a2.png",
   "priceUsd": "24,99 $"
+ },
+ {
+  "id": "clavier-mad60-hall-effect",
+  "name": "Clavier gaming MAD60 V2 : switches magnétiques hall effect",
+  "type": "physical",
+  "cat": "Gaming",
+  "price": "52,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le clavier 60% à switches magnétiques hall effect, la tech qui monte chez les gamers : rapidité extrême, course réglable, RGB. 33 avis vérifiés, 4,6/5.",
+  "fourn": "Fierce Gaming Gear",
+  "lien": "https://f.gg/products/mad-60-v2",
+  "img": "https://cdn.shopify.com/s/files/1/0736/9641/1904/files/2_63321e3f-ce70-4867-9016-5f275c098b39.jpg",
+  "priceUsd": "35,98 $"
+ },
+ {
+  "id": "souris-vxe-dragonfly-x3",
+  "name": "Souris gaming VXE Dragonfly X3 : ultra légère, sans fil",
+  "type": "physical",
+  "cat": "Gaming",
+  "price": "36,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Souris sans fil ultralégère pensée pour le FPS : capteur précis, poids plume, le compagnon du clavier MAD60. 31 avis vérifiés, 4,7/5.",
+  "fourn": "ATK Gaming Gear",
+  "lien": "https://www.atk.store/products/vxe-dragonfly-x3-series-lightweight-wireless-mouse",
+  "img": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/4fe40f089696834c4906303a743d01c5_63743558-a19e-44c8-8446-fdefaadf30b9.jpg",
+  "priceUsd": "24,98 $"
+ },
+ {
+  "id": "lampe-dragon-feu",
+  "name": "Lampe dragon cracheur de feu DragonbreathLamp",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "49,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le dragon qui crache une flamme LED réaliste : la lampe virale qui fait réagir tout le monde. Effet flamme rouge, parfait sur un bureau. 1459 avis vérifiés, 4,9/5.",
+  "fourn": "OnlyViralFinds",
+  "lien": "https://www.onlyviralfinds.com/products/dragonbreathlamp",
+  "img": "https://cdn.shopify.com/s/files/1/1066/8736/5460/files/dragonbreathlamp-variant-firebreath-red.png",
+  "priceUsd": "34,00 $"
  }
 ]
