@@ -1327,5 +1327,44 @@
   "lien": "https://takaramodel.com/products/4kwallpaper-set",
   "img": "https://cdn.shopify.com/s/files/1/0553/7015/4119/products/4K-Gundam-Wallpaper-Set-_-Takara-Model-Studio-52808198.jpg",
   "priceUsd": "1,23 $"
+ },
+ {
+  "id": "projecteur-noel-flocons",
+  "name": "Projecteur flocons de neige de Noël avec télécommande",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "48,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Transforme ta chambre ou ta façade en paysage de Noël : flocons de neige animés, télécommande et minuteur inclus. Le classique des fêtes qui fait son effet. 149 avis vérifiés, 4,8/5.",
+  "fourn": "Hinlex",
+  "lien": "https://www.hinlex.com/products/dynamic-rotating-christmas-projector-light",
+  "img": "https://cdn.shopify.com/s/files/1/1000/4021/2849/files/71jyO0N6ZtL._AC_SL1500.jpg",
+  "priceUsd": "32,99 $"
+ },
+ {
+  "id": "gants-chauffants-hiver",
+  "name": "Gants chauffants d'hiver avec boutons tactiles",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "58,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Des gants thermiques avec système chauffant sur batterie et boutons tactiles : plus jamais de doigts gelés en jouant dehors ni en écrivant sur ton téléphone. 10 avis vérifiés, 4,8/5.",
+  "fourn": "Casa Matto",
+  "lien": "https://casamatto.com/products/heated-gloves-winter-thermal-electric-touchscreen-non-slip",
+  "img": "https://cdn.shopify.com/s/files/1/0953/5242/2777/files/heated-gloves-winter-thermal-electric-touchscreen-non-slip-3.jpg",
+  "priceUsd": "39,99 $"
+ },
+ {
+  "id": "fontaine-eau-chat",
+  "name": "Fontaine à eau pour chat en inox 3,2 L",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "57,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "La fontaine intelligente en inox qui fait boire ton chat sans effort : eau filtrée en continu, 3,2 L, ultra silencieuse. 168 avis vérifiés, 4,9/5.",
+  "fourn": "SmartPet",
+  "lien": "https://smartpet.top/products/intelligent-stainless-steel-3-2l-cat-water-fountain",
+  "img": "https://cdn.shopify.com/s/files/1/0835/2074/9877/files/S35987b4d90934b658d009dffb919c058v.jpg",
+  "priceUsd": "39,19 $"
  }
 ]
