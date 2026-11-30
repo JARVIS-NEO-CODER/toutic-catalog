@@ -1366,5 +1366,44 @@
   "lien": "https://smartpet.top/products/intelligent-stainless-steel-3-2l-cat-water-fountain",
   "img": "https://cdn.shopify.com/s/files/1/0835/2074/9877/files/S35987b4d90934b658d009dffb919c058v.jpg",
   "priceUsd": "39,19 $"
+ },
+ {
+  "id": "support-casque-gaming-rgb",
+  "name": "Support casque gaming RGB avec hub USB",
+  "type": "physical",
+  "cat": "Gaming",
+  "price": "24,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le support qui termine ton setup : casque suspendu sur éclairage RGB, base stable. 26 avis vérifiés, 4,5/5.",
+  "fourn": "Austrige",
+  "lien": "https://austrige.com/products/gaming-headphone-stand",
+  "img": "https://cdn.shopify.com/s/files/1/0778/2131/3318/files/gaming-headphone-stand-rgb-black-729.jpg",
+  "priceUsd": "17,15 $"
+ },
+ {
+  "id": "sweat-plaid-sherpa",
+  "name": "Sweat-plaid sherpa oversize : la couverture que tu portes",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "52,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le hoodie-couverture oversize ultra doux réversible, pour jouer ou réviser au chaud sans quitter le canapé. 103 avis vérifiés, 4,9/5.",
+  "fourn": "MissHoodzy",
+  "lien": "https://misshoodzy.com/products/knit-reversible-sherpa-hooded-throws-48x65-light-grey",
+  "img": "https://cdn.shopify.com/s/files/1/0643/2371/5115/files/65443.ECZ.74.jpg",
+  "priceUsd": "36,00 $"
+ },
+ {
+  "id": "pack-mockups-mega",
+  "name": "Pack Mega Mockups : 200+ mockups Canva prêts à l'emploi",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "27,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Tout ce qu'il faut pour présenter tes créations comme un pro : mockups Canva éditables pour vêtements, téléphones, affiches et plus. Téléchargement immédiat. 12 avis vérifiés, 5/5.",
+  "fourn": "Gold City Ventures",
+  "lien": "https://shop.goldcityventures.com/products/mega-mockup-bundle",
+  "img": "https://cdn.shopify.com/s/files/1/0530/5342/3767/files/1_d79ebc0d-0043-48a2-8f4f-8bbe6c259258.jpg",
+  "priceUsd": "29,99 $"
  }
 ]
