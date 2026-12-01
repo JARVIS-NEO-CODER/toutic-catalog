@@ -1405,5 +1405,44 @@
   "lien": "https://shop.goldcityventures.com/products/mega-mockup-bundle",
   "img": "https://cdn.shopify.com/s/files/1/0530/5342/3767/files/1_d79ebc0d-0043-48a2-8f4f-8bbe6c259258.jpg",
   "priceUsd": "29,99 $"
+ },
+ {
+  "id": "lampe-coucher-soleil",
+  "name": "Lampe coucher de soleil : le coucher de soleil dans ta chambre",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "23,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le projecteur virale de TikTok : une lueur de fin de journée sur ton mur en 2 secondes. Photos et vidéos stylées garanties. 10 avis vérifiés, 4,6/5.",
+  "fourn": "Roomed",
+  "lien": "https://roomed.store/products/sunset-lamp",
+  "img": "https://cdn.shopify.com/s/files/1/0818/5262/9240/files/citrus-enhanced_14.jpg",
+  "priceUsd": "15,99 $"
+ },
+ {
+  "id": "pack-polices-premium",
+  "name": "Pack polices premium : 100+ polices à télécharger",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "8,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Un paquet de polices design pour tes montages, miniatures et covers. Compatible PC et Mac, téléchargement immédiat.",
+  "fourn": "So Fontsy",
+  "lien": "https://sofontsy.com/products/premium-design-and-font-bundle",
+  "img": "https://cdn.shopify.com/s/files/1/0210/2853/6384/products/so-fontsy-premium-design-font-bundle-bundle-so-fontsy-design-shop-574592.jpg",
+  "priceUsd": "9,99 $"
+ },
+ {
+  "id": "tapis-bureau-xl-rgb",
+  "name": "Tapis de bureau XXL RGB avec bord lumineux",
+  "type": "physical",
+  "cat": "Gaming",
+  "price": "87,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le tapis 80x40 cm qui encadre ton setup d'un halo RGB, surface XXL pour clavier et souris. 230 avis vérifiés, 4,9/5.",
+  "fourn": "Epic Design Pads",
+  "lien": "https://epicdesignpads.com/products/xl-rgb-custom-desk-pad-and-mousepads",
+  "img": "https://cdn.shopify.com/s/files/1/0073/8384/2898/files/xl-rgb-custom-desk-pad-80-x-40cm-custom-rgb-photo-desk-mat-epic-design-pads-2.jpg",
+  "priceUsd": "59,99 $"
  }
 ]
