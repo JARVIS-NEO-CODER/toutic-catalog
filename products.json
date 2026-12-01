@@ -1444,5 +1444,44 @@
   "lien": "https://epicdesignpads.com/products/xl-rgb-custom-desk-pad-and-mousepads",
   "img": "https://cdn.shopify.com/s/files/1/0073/8384/2898/files/xl-rgb-custom-desk-pad-80-x-40cm-custom-rgb-photo-desk-mat-epic-design-pads-2.jpg",
   "priceUsd": "59,99 $"
+ },
+ {
+  "id": "sapin-noel-enneige-led",
+  "name": "Mini sapin de Noël enneigé avec lumières LED",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "26,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le petit sapin enneigé LED (15 à 30 cm) qui fait tout le charme de Noël sur un bureau, une étagère ou une table de nuit. 500 avis vérifiés, 4,7/5.",
+  "fourn": "Gathered Decor",
+  "lien": "https://gathereddecor.com/products/1pc-led-light-mini-artificial-christmas-trees-decorations-festival-tabletop-miniature-snow-frost-xmas-tree-decor-4sizes",
+  "img": "https://cdn.shopify.com/s/files/1/1034/7000/6601/files/S68755ab4d2f74d2892558f8b1c3e8d42e.webp",
+  "priceUsd": "18,00 $"
+ },
+ {
+  "id": "calendrier-avent-bois",
+  "name": "Calendrier de l'Avent en bois à remplir soi-même (24 tiroirs)",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "55,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "La maison-calendrier réutilisable chaque année : tu remplis les 24 tiroirs avec tes petites surprises. Marque spécialiste de l'Avent (BRUBAKER). 40 cm de haut.",
+  "fourn": "BRUBAKER",
+  "lien": "https://brubaker-usa.com/products/brubaker-wooden-advent-calendar-to-fill-with-24-drawers-diy-unfinished-christmas-calendar-for-painting-crafting-and-self-design-christmas-house-15-9-inch-high",
+  "img": "https://cdn.shopify.com/s/files/1/1467/4554/products/AdventCalendar_PETZ21002__4251219635989.2500.000_1.jpg",
+  "priceUsd": "37,99 $"
+ },
+ {
+  "id": "porte-manette-mural",
+  "name": "Porte-manettes mural universel (Xbox, PS5, Switch)",
+  "type": "physical",
+  "cat": "Gaming",
+  "price": "19,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Fixe tes manettes au mur comme des trophées : support universel solide pour Xbox, PS5, PS4 et Switch. Marque accessories reconnue (Brainwavz).",
+  "fourn": "Brainwavz",
+  "lien": "https://www.brainwavzaudio.com/products/ugc-x-universal-game-controller-wall-mount",
+  "img": "https://cdn.shopify.com/s/files/1/0953/2124/products/BWAVZ_UGC-X_BLK_10.jpg",
+  "priceUsd": "13,59 $"
  }
 ]
