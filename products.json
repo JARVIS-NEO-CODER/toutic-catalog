@@ -1522,5 +1522,31 @@
   "lien": "https://www.dopamine-frame.com/products/the-complete-lut-bundle",
   "img": "https://cdn.shopify.com/s/files/1/0905/9303/4564/files/CompleteLUTBundle.png",
   "priceUsd": "49,99 $"
+ },
+ {
+  "id": "chaussettes-chauffantes-rechargeables",
+  "name": "Chaussettes chauffantes rechargeables (6000 mAh)",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "102,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Des pieds au chaud tout l'hiver : batteries rechargeables 6000 mAh, 3 niveaux de chaleur, jusqu'à plusieurs heures par charge. Marque spécialiste du textile chauffant. 1601 avis vérifiés, 5/5.",
+  "fourn": "Naturwide",
+  "lien": "https://naturwide.de/products/heated-socks-rechargeable-6000mah-winter-sports-outdoor-warmth",
+  "img": "https://cdn.shopify.com/s/files/1/0864/6773/9978/files/RechargeableThermalSocks.png",
+  "priceUsd": "69,90 $"
+ },
+ {
+  "id": "mini-frigo-cosmetiques",
+  "name": "Mini frigo cosmétiques avec miroir LED (4 L)",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "87,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Garde tes sérums, masques et crèmes au frais sur ton bureau : mini frigo 4 L avec miroir LED réglable, chaud ou froid, se branche aussi en voiture. Le must des routines skincare. 59 avis vérifiés, 4,7/5.",
+  "fourn": "Acruxl",
+  "lien": "https://acruxl.com/products/yashe-mini-skincare-food-fridge-with-dimmable-led-mirror-4l-6-cans-cooler-warmer-portable-for-makeup-beauty-food-office-car",
+  "img": "https://cdn.shopify.com/s/files/1/0555/0817/2931/files/GUEST_fb17b383-503a-4dfb-b547-4e743b7f6cfb.jpg",
+  "priceUsd": "59,99 $"
  }
 ]
