@@ -1483,5 +1483,44 @@
   "lien": "https://www.brainwavzaudio.com/products/ugc-x-universal-game-controller-wall-mount",
   "img": "https://cdn.shopify.com/s/files/1/0953/2124/products/BWAVZ_UGC-X_BLK_10.jpg",
   "priceUsd": "13,59 $"
+ },
+ {
+  "id": "chauffe-mains-rechargeable",
+  "name": "Chauffe-mains rechargeable de poche",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "80,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Se glisse dans la poche, chauffe en quelques secondes et tient des heures : indispensable pour les trajets à vélo, les arrêts de bus et le récré d'hiver. Marque spécialiste. 111 avis vérifiés, 5/5.",
+  "fourn": "Bergheat",
+  "lien": "https://bergheat.com/products/bergheat-rechargeable-hand-warmer",
+  "img": "https://cdn.shopify.com/s/files/1/1078/9938/8235/files/bh-pdp-glut-galerie-rosa.webp",
+  "priceUsd": "54,90 $"
+ },
+ {
+  "id": "ecran-pixel-art-divoom",
+  "name": "Écran pixel art Divoom Pixoo 16 : ta pixel art animée au mur",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "102,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "L'écran LED 16x16 pilotable par appli : pixel art, animations, horloge, notifications de jeux. Le gadget culte des setups gaming, de la vraie marque Divoom. 129 avis vérifiés, 4,7/5.",
+  "fourn": "Divoom",
+  "lien": "https://divoom.com/products/divoom-pixoo",
+  "img": "https://cdn.shopify.com/s/files/1/0082/4105/3814/files/pixoo16-16-1.jpg",
+  "priceUsd": "69,99 $"
+ },
+ {
+  "id": "pack-luts-cinema",
+  "name": "Pack LUTs cinéma : 100+ filtres pro pour tes montages",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "45,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Le bundle complet de LUTs cinéma : applique un look de film à tes vidéos en un clic (CapCut, Premiere, DaVinci...). 447 avis vérifiés, 4,9/5.",
+  "fourn": "Dopamine Frame",
+  "lien": "https://www.dopamine-frame.com/products/the-complete-lut-bundle",
+  "img": "https://cdn.shopify.com/s/files/1/0905/9303/4564/files/CompleteLUTBundle.png",
+  "priceUsd": "49,99 $"
  }
 ]
