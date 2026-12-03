@@ -1587,5 +1587,31 @@
   "lien": "https://www.streamdesignz.com/products/animated-stream-overlay-package-onyx",
   "img": "https://cdn.shopify.com/s/files/1/0601/8760/7234/products/Onyx-Thumbnail.jpg",
   "priceUsd": "24,99 $"
+ },
+ {
+  "id": "panneaux-lumineux-hexagones",
+  "name": "Panneaux lumineux hexagonaux RGB (pack de 8)",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "102,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Les panneaux hexagonaux qui transforment un mur en oeuvre d'art : modules RGB modulables à coller, pilotables par appli, synchronisés à la musique. Le look néon-modulaire des setups gaming. 30 avis vérifiés, 4,9/5.",
+  "fourn": "Lumaz",
+  "lien": "https://lumazlife.com/products/lumaz-smart-rgb-hexagon-lights",
+  "img": "https://cdn.shopify.com/s/files/1/0652/9934/9656/files/smart-led-rgb-hexagon-wall-lights-n27-1-8.webp",
+  "priceUsd": "69,99 $"
+ },
+ {
+  "id": "pack-effets-film-flickers",
+  "name": "Pack effets Film Flickers : look vieux film pour tes montages",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "35,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Donne un grain de vieux film à tes vidéos : scintillement, grain, rayures et flashs de projecteur, effets prêts à glisser dans tes montages (Premiere, After Effects, DaVinci). Marque spécialiste des effets vidéo. 151 avis vérifiés, 4,8/5.",
+  "fourn": "Tiny Tapes",
+  "lien": "https://tinytapes.ca/products/film-flickers",
+  "img": "https://cdn.shopify.com/s/files/1/0306/3457/3868/files/filmflickersnew.png",
+  "priceUsd": "39,00 $"
  }
 ]
