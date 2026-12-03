@@ -1548,5 +1548,44 @@
   "lien": "https://acruxl.com/products/yashe-mini-skincare-food-fridge-with-dimmable-led-mirror-4l-6-cans-cooler-warmer-portable-for-makeup-beauty-food-office-car",
   "img": "https://cdn.shopify.com/s/files/1/0555/0817/2931/files/GUEST_fb17b383-503a-4dfb-b547-4e743b7f6cfb.jpg",
   "priceUsd": "59,99 $"
+ },
+ {
+  "id": "tapis-chauffant-pieds",
+  "name": "Tapis chauffant pour les pieds sous le bureau (USB)",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "51,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Pieds au chaud pendant tes sessions gaming ou tes devoirs : tapis USB branche-sur-PC, chauffe doux et réglable, housse douce amovible. Marque spécialiste du matériel d'hiver. 100 avis vérifiés, 4,6/5.",
+  "fourn": "Gear Elevation",
+  "lien": "https://www.gearelevation.com/products/cozy-usb-powered-electric-foot-warmer-energy-efficient-safe-and-perfect-for-toasty-toes-all-day",
+  "img": "https://cdn.shopify.com/s/files/1/0008/5894/7642/files/01_gray_foot_warmer_at_desk_hero.jpg",
+  "priceUsd": "34,99 $"
+ },
+ {
+  "id": "collier-chaine-cuban",
+  "name": "Collier chaîne cuban en acier inoxydable (5 mm)",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "52,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "La chaîne cuban qui complète tous les outfits : acier inoxydable solide, 5 mm, 45 cm, ne noircit pas et ne tire pas sur la peau. Marque bijouterie reconnue. 1177 avis vérifiés, 5/5.",
+  "fourn": "FaithHeart Jewelry",
+  "lien": "https://faithheart-jewelry.com/products/miami-cuban-link-chain-necklaces-5-7-9-12-mm-chain-for-men",
+  "img": "https://cdn.shopify.com/s/files/1/0742/2879/3656/files/cuban-link-chain-necklace-BTN27156G-5.jpg",
+  "priceUsd": "35,99 $"
+ },
+ {
+  "id": "pack-overlay-stream",
+  "name": "Pack overlay de stream animé (Twitch, Kick, OBS)",
+  "type": "digital",
+  "cat": "Digital",
+  "price": "22,99 €",
+  "status": "Téléchargement direct",
+  "desc": "Passe ta stream au niveau au-dessus : overlays animés, écrans de départ et pause, alertes, webcam frame. Compatible OBS, Streamlabs et Twitch. Marque spécialiste du design de stream. 24 avis vérifiés, 5/5.",
+  "fourn": "Stream Designz",
+  "lien": "https://www.streamdesignz.com/products/animated-stream-overlay-package-onyx",
+  "img": "https://cdn.shopify.com/s/files/1/0601/8760/7234/products/Onyx-Thumbnail.jpg",
+  "priceUsd": "24,99 $"
  }
 ]
