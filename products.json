@@ -1613,5 +1613,44 @@
   "lien": "https://tinytapes.ca/products/film-flickers",
   "img": "https://cdn.shopify.com/s/files/1/0306/3457/3868/files/filmflickersnew.png",
   "priceUsd": "39,00 $"
+ },
+ {
+  "id": "pot-bonsai-flottant",
+  "name": "Pot de plante flottant Air Bonsai : ta plante en lévitation",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "81,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "La plante qui flotte et tourne dans les airs au-dessus de son pot magnétique : l'effet waouh garanti sur un bureau ou une étagère. Prise EU. Marque déco spécialiste. 23 avis vérifiés, 4,7/5.",
+  "fourn": "That Organized Home",
+  "lien": "https://www.that-organized-home.com/products/air-bonsai-flower-pot",
+  "img": "https://cdn.shopify.com/s/files/1/0249/2212/8439/files/S54fbd76f0eda429eb8d98efb66c6fef3s.webp",
+  "priceUsd": "55,99 $"
+ },
+ {
+  "id": "peluche-capybara-geant",
+  "name": "Peluche capybara géante (50 cm)",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "58,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "La star de TikTok version géante : un capybara tout doux de 50 cm à câliner, parfait comme oreiller. L'animal le plus chill du monde arrive chez toi. 48 avis vérifiés, 4,9/5.",
+  "fourn": "Velmesta",
+  "lien": "https://www.velmesta.com/products/velmesta-capybara-plush-pillow",
+  "img": "https://cdn.shopify.com/s/files/1/0896/2890/1410/files/hf_20261022_160544_8b7ae799-95a5-47dc-901b-323b6ef5661a.png",
+  "priceUsd": "39,99 $"
+ },
+ {
+  "id": "mini-drone-camera",
+  "name": "Mini drone pliable avec caméra HD",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "92,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Petit, pliable, avec caméra HD et retour vidéo WiFi sur ton téléphone : il tient dans la poche et se pilote depuis l'appli, maintien d'altitude pour les débutants. 21 avis vérifiés, 4,7/5.",
+  "fourn": "FUNYAT",
+  "lien": "https://funyat.com/products/mini-drone-v2-4k-1080p-hd-camera-wifi-fpv-air-pressure-altitude-hold-rc-drone",
+  "img": "https://cdn.shopify.com/s/files/1/0746/7158/7626/files/MiniDroneV24K1080PHDCameraWiFiFpvAirPressureAltitudeHoldRCDrone.jpg",
+  "priceUsd": "62,98 $"
  }
 ]
