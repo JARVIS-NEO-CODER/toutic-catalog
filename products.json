@@ -1717,5 +1717,44 @@
   "lien": "https://clashivfx.com/products/5000-sfx-ultimate-pack",
   "img": "https://cdn.shopify.com/s/files/1/0687/5221/2143/files/ChatGPTImage26jul2026_17_40_47_0-00-00-00.webp",
   "priceUsd": "9,99 $"
+ },
+ {
+  "id": "pantoufles-chauffantes-usb",
+  "name": "Pantoufles chauffantes USB (hiver)",
+  "type": "physical",
+  "cat": "Mode",
+  "price": "36,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Les pieds au chaud tout l'hiver : pantoufles en peluche qui se branchent en USB, trois niveaux de chaleur. Le must à la maison quand il fait froid dehors. 28 avis vérifiés, 4,8/5.",
+  "fourn": "Belro",
+  "lien": "https://belroshop.com/products/usb-heated-slippers-electric-foot-warmer",
+  "img": "https://cdn.shopify.com/s/files/1/0178/9896/3044/files/irQRVVFYYrFvlcLcxP.jpg",
+  "priceUsd": "24,97 $"
+ },
+ {
+  "id": "machine-popcorn-retro",
+  "name": "Machine à pop-corn rétro sans huile",
+  "type": "physical",
+  "cat": "Tech",
+  "price": "81,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "Le look stand de fête foraine version mini : jusqu'à 12 tasses de pop-corn à l'air chaud, sans huile, pour les soirées film et gaming. Mesurette incluse. 7485 avis vérifiés, 4,2/5.",
+  "fourn": "Velkora Kitchen",
+  "lien": "https://velkorakitchen.com/products/b0g3c8kkm5",
+  "img": "https://cdn.shopify.com/s/files/1/0651/1833/9135/files/41cq6tkXGUL._AC_SL1500.jpg",
+  "priceUsd": "55,98 $"
+ },
+ {
+  "id": "diffuseur-flamme-aroma",
+  "name": "Diffuseur d'arômes effet flamme (350 ml)",
+  "type": "physical",
+  "cat": "Déco",
+  "price": "55,99 €",
+  "status": "Expédié par le fournisseur",
+  "desc": "L'effet feu de cheminée sans le feu : brume d'arômes avec flamme LED réaliste (bleue ou rouge), silencieux, pour une ambiance cozy instantanée. 192 avis vérifiés, 4,7/5.",
+  "fourn": "Aroma Paradise",
+  "lien": "https://aromaparadise.com/products/thick-warm-flame-diffuser",
+  "img": "https://cdn.shopify.com/s/files/1/0658/4644/4213/files/thinckwarmflame.jpg",
+  "priceUsd": "37,99 $"
  }
 ]
